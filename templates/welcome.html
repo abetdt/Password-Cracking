@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Xin chào</title>
+    <link rel="icon" type="image/png" href="/static/favicon.png">
+    <link rel="stylesheet" href="/static/style.css">
+    <style>
+        .welcome-box {
+            background: #fff;
+            max-width: 400px;
+            margin: 80px auto;
+            padding: 36px 32px 28px 32px;
+            border-radius: 12px;
+            box-shadow: 0 2px 18px rgba(0,0,0,0.10);
+            text-align: center;
+        }
+        .welcome-box h1 {
+            color: #1877f2;
+            margin-bottom: 18px;
+        }
+        .welcome-box p {
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 24px;
+        }
+        .logout-btn {
+            display: inline-block;
+            padding: 10px 24px;
+            background: #e74c3c;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background 0.2s;
+        }
+        .logout-btn:hover {
+            background: #c0392b;
+        }
+    </style>
+</head>
+<body>
+    <div class="welcome-box">
+        <h1>Xin chào, {{ username }}!</h1>
+        <p>Chúc bạn một ngày tốt lành 😊</p>
+        <a href="/logout" class="logout-btn">Đăng xuất</a>
+    </div>
+</body>
+</html>
